@@ -16,6 +16,13 @@ A Roblox environment and gameplay prototype combining procedural/modular Luau bu
 - Blender-to-Roblox 3D asset pipeline
 - Backlog-driven iterative map and gameplay development
 
+
+## Visual Preview
+
+![Destruction Area Preview](destruct_area.jpg)
+
+![Ora Destruction Mechanics](destruct_ora.jpg)
+
 ## Setup & Usage
 
 ```bash
