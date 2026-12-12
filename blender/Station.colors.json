@@ -1,0 +1,21 @@
+{
+ "Stn_Wall": "F1E4C8",
+ "Stn_Wall2": "EAD5AE",
+ "Stn_Trim": "FBF7EE",
+ "Stn_Roof": "8A4B3C",
+ "Stn_RoofRib": "713B2F",
+ "Stn_Dome": "5FA59A",
+ "Stn_DomeRib": "4A8A80",
+ "Stn_Glass": "2E3D5C",
+ "Stn_Wood": "6B4A3A",
+ "Stn_Concrete": "B9B2A6",
+ "Stn_Stone": "CFC4AE",
+ "Stn_Metal": "4F5A66",
+ "Stn_Accent": "B7463C",
+ "Stn_Accent2": "3C6E8F",
+ "Stn_Gold": "D9B45A",
+ "Stn_Leaf": "5E9A4E",
+ "Stn_Canopy": "D9D3C5",
+ "Stn_Sign": "FBF7EE",
+ "Stn_Outline": "1E1A24"
+}

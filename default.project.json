@@ -1,0 +1,62 @@
+{
+  "name": "MoriohCho",
+  "servePort": 34872,
+  "tree": {
+    "$className": "DataModel",
+    "ServerScriptService": {
+      "$className": "ServerScriptService",
+      "Server": {
+        "$path": "src/server"
+      }
+    },
+    "ServerStorage": {
+      "$className": "ServerStorage",
+      "$ignoreUnknownInstances": true,
+      "MoriohKit": {
+        "$path": "src/build/MoriohKit.luau"
+      },
+      "MoriohKit2": {
+        "$path": "src/build/MoriohKit2.luau"
+      },
+      "ImportFix": {
+        "$path": "src/build/ImportFix.luau"
+      },
+      "StationInterior": {
+        "$path": "src/build/StationInterior.luau"
+      },
+      "SchoolInterior": {
+        "$path": "src/build/SchoolInterior.luau"
+      },
+      "CafeInterior": {
+        "$path": "src/build/CafeInterior.luau"
+      },
+      "ParkExpansion": {
+        "$path": "src/build/ParkExpansion.luau"
+      },
+      "CemeteryBuild": {
+        "$path": "src/build/CemeteryBuild.luau"
+      },
+      "DestructionPrep": {
+        "$path": "src/build/DestructionPrep.luau"
+      },
+      "DestructColors": {
+        "$path": "src/build/DestructColors"
+      }
+    },
+    "ReplicatedStorage": {
+      "$className": "ReplicatedStorage",
+      "Common": {
+        "$path": "src/shared"
+      }
+    },
+    "StarterPlayer": {
+      "$className": "StarterPlayer",
+      "StarterPlayerScripts": {
+        "$className": "StarterPlayerScripts",
+        "Client": {
+          "$path": "src/client"
+        }
+      }
+    }
+  }
+}
